@@ -3,17 +3,21 @@ import {
   Component,
   OnDestroy,
   effect,
-  inject
+  inject,
+  signal
 } from '@angular/core';
 import { ActivatedRoute, Router } from '@angular/router';
 import { toSignal } from '@angular/core/rxjs-interop';
 import { NotesService } from '../../core/services/notes.service';
 import { NoteToolbarComponent } from './note-toolbar/note-toolbar.component';
+import { EditorPaneComponent } from './editor-pane.component';
+import { PreviewPaneComponent } from './preview-pane.component';
+import { SplitModule } from 'angular-split';
 
 @Component({
   selector: 'app-editor-page',
   standalone: true,
-  imports: [NoteToolbarComponent],
+  imports: [NoteToolbarComponent, EditorPaneComponent, PreviewPaneComponent, SplitModule],
   templateUrl: './editor-page.component.html',
   styleUrl: './editor-page.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush
@@ -26,6 +30,7 @@ export class EditorPageComponent implements OnDestroy {
   private readonly paramMap = toSignal(this.route.paramMap, { requireSync: true });
 
   readonly activeNote = this.notes.activeNote;
+  protected editContent = signal<string>('');
 
   constructor() {
     effect(() => {
@@ -41,6 +46,27 @@ export class EditorPageComponent implements OnDestroy {
       const id = map.get('id');
       if (id) this.notes.setActiveNote(id);
     });
+
+    // When active note changes, load its content
+    effect(() => {
+      const note = this.activeNote();
+      if (note) {
+        this.editContent.set(note.content || '');
+      } else {
+        this.editContent.set('');
+      }
+    });
+  }
+
+  onEditorContent(newContent: string): void {
+    // Editor → Preview: update local state
+    this.editContent.set(newContent);
+
+    // Notify NotesService to debounce-persist the change
+    const note = this.activeNote();
+    if (note) {
+      this.notes.updateNote(note.id, { content: newContent });
+    }
   }
 
   ngOnDestroy(): void {
