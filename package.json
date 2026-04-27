@@ -24,7 +24,11 @@
     "@codemirror/state": "^6.6.0",
     "@codemirror/view": "^6.41.1",
     "@ks89/ngx-codemirror6": "^3.0.0",
+    "@types/prismjs": "^1.26.6",
     "codemirror": "^6.0.2",
+    "marked": "^17.0.6",
+    "ngx-markdown": "^21.2.0",
+    "prismjs": "^1.30.0",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0",
     "zone.js": "^0.16.1"
