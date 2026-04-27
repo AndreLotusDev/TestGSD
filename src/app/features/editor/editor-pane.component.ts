@@ -9,10 +9,12 @@ import {
   ElementRef,
   effect,
   signal,
-  ChangeDetectionStrategy
+  ChangeDetectionStrategy,
+  inject
 } from '@angular/core';
 import { EditorView, BasicSetup } from 'codemirror';
 import { markdown } from '@codemirror/lang-markdown';
+import { KeyboardShortcutsService } from './keyboard-shortcuts.service';
 
 @Component({
   selector: 'app-editor-pane',
@@ -30,6 +32,7 @@ export class EditorPaneComponent implements OnInit, OnDestroy {
   private contentDebounced = signal('');
   private ignoreNextUpdate = false;
   private debounceTimeout: ReturnType<typeof setTimeout> | undefined;
+  private keyboardShortcuts = inject(KeyboardShortcutsService);
 
   constructor(private ngZone: NgZone) {
     // When content input changes (from parent), update editor
@@ -81,6 +84,32 @@ export class EditorPaneComponent implements OnInit, OnDestroy {
               this.debounceTimeout = setTimeout(() => {
                 this.contentDebounced.set(newContent);
               }, 300);
+            }
+          }),
+          // Keyboard event handler for custom shortcuts
+          EditorView.domEventHandlers({
+            keydown: (event, view) => {
+              if (event.ctrlKey || event.metaKey) {
+                switch (event.key.toLowerCase()) {
+                  case 'b':
+                    event.preventDefault();
+                    this.keyboardShortcuts.wrapSelection(view, '**', '**');
+                    return true;
+                  case 'i':
+                    event.preventDefault();
+                    this.keyboardShortcuts.wrapSelection(view, '*', '*');
+                    return true;
+                  case 'k':
+                    event.preventDefault();
+                    this.keyboardShortcuts.insertLink(view);
+                    return true;
+                }
+              } else if (event.key === 'Tab') {
+                event.preventDefault();
+                this.keyboardShortcuts.indentSelection(view);
+                return true;
+              }
+              return false;
             }
           })
         ],
