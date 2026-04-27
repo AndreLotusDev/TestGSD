@@ -3,15 +3,15 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: executing
-stopped_at: Completed 01-02-PLAN.md — StorageService and NotesService signal store
-last_updated: "2026-04-27T16:51:03.644Z"
+stopped_at: Completed 01-03-PLAN.md — App shell, router, and EditorPageComponent
+last_updated: "2026-04-27T16:57:09.241Z"
 last_activity: 2026-04-27
 progress:
   total_phases: 4
   completed_phases: 0
   total_plans: 5
-  completed_plans: 2
-  percent: 40
+  completed_plans: 3
+  percent: 60
 ---
 
 # Project State
@@ -26,11 +26,11 @@ See: .planning/PROJECT.md (updated 2026-04-24)
 ## Current Position
 
 Phase: 01 (app-shell-note-management) — EXECUTING
-Plan: 3 of 5
+Plan: 4 of 5
 Status: Ready to execute
 Last activity: 2026-04-27
 
-Progress: [████░░░░░░] 40%
+Progress: [██████░░░░] 60%
 
 ## Performance Metrics
 
@@ -54,6 +54,7 @@ Progress: [████░░░░░░] 40%
 *Updated after each plan completion*
 | Phase 01-app-shell-note-management P01 | 6 minutes | 3 tasks | 29 files |
 | Phase 01 P02 | 5 minutes | 2 tasks | 4 files |
+| Phase 01-app-shell-note-management P03 | 3 minutes | 3 tasks | 9 files |
 
 ## Accumulated Context
 
@@ -72,6 +73,9 @@ Recent decisions affecting current work:
 - Angular 21 test runner uses Vitest (not Karma/Jasmine) — test specs use vi.spyOn/vi.useFakeTimers instead of jasmine APIs
 - NotesService.updateNote debounces ONLY content-only patches at 400ms; title/folder/tag changes are immediate
 - Single effect() in NotesService persists full AppState to StorageService on every signal change — prevents double-write per tick
+- Angular 21 app.ts/html/scss naming convention (no .component. suffix) carried from Plan 01 — App class is root component
+- withHashLocation() chosen for hash-based routing — no server rewrite needed for personal SPA deployment
+- Wildcard ** redirects to /note/new which creates a note by design — accepted product UX behavior (T-01-15)
 
 ### Pending Todos
 
@@ -93,6 +97,6 @@ Items acknowledged and carried forward from previous milestone close:
 
 ## Session Continuity
 
-Last session: 2026-04-27T16:51:03.631Z
-Stopped at: Completed 01-02-PLAN.md — StorageService and NotesService signal store
+Last session: 2026-04-27T16:57:09.229Z
+Stopped at: Completed 01-03-PLAN.md — App shell, router, and EditorPageComponent
 Resume file: None
