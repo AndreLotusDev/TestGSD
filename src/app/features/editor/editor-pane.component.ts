@@ -14,6 +14,7 @@ import {
 } from '@angular/core';
 import { EditorView, basicSetup } from 'codemirror';
 import { markdown } from '@codemirror/lang-markdown';
+import { languages } from '@codemirror/language-data';
 import { KeyboardShortcutsService } from './keyboard-shortcuts.service';
 
 @Component({
@@ -74,7 +75,7 @@ export class EditorPaneComponent implements OnInit, OnDestroy {
         doc: this.content(),
         extensions: [
           basicSetup,
-          markdown(),
+          markdown({ codeLanguages: languages }),
           EditorView.updateListener.of((update) => {
             if (update.docChanged) {
               const newContent = update.state.doc.toString();

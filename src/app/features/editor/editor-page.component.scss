@@ -67,28 +67,18 @@
   }
 }
 
-.editor-pane-wrapper,
-.preview-pane-wrapper {
-  width: 100%;
+.panes-layout {
+  display: flex;
   height: 100%;
   overflow: hidden;
-}
 
-.split-container {
-  width: 100%;
-  height: 100%;
-
-  as-split-area {
+  .pane {
+    flex: 1;
     overflow: hidden;
+    min-width: 0;
   }
 
-  as-split-gutter {
-    background-color: #e0e0e0;
-    cursor: col-resize;
-    transition: background-color 0.2s;
-
-    &:hover {
-      background-color: #0366d6;
-    }
+  .editor-slot + .preview-slot {
+    border-left: 1px solid #e0e0e0;
   }
 }

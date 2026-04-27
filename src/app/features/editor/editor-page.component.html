@@ -38,40 +38,19 @@
     </div>
 
     <div class="editor-page__body" data-testid="editor-body-slot">
-      @if (isSplitView()) {
-        <as-split [direction]="'horizontal'" class="split-container">
-          <!-- Editor Pane (left) -->
-          <as-split-area [size]="50">
-            <app-editor-pane
-              [content]="editContent()"
-              (contentChange)="onEditorContent($event)"
-            ></app-editor-pane>
-          </as-split-area>
-
-          <!-- Draggable Divider -->
-          <as-split-gutter></as-split-gutter>
-
-          <!-- Preview Pane (right) -->
-          <as-split-area [size]="50">
-            <app-preview-pane
-              [content]="editContent()"
-            ></app-preview-pane>
-          </as-split-area>
-        </as-split>
-      } @else if (isEditorOnly()) {
-        <div class="editor-pane-wrapper">
+      <div class="panes-layout">
+        <div class="pane editor-slot" [style.display]="isPreviewOnly() ? 'none' : null">
           <app-editor-pane
             [content]="editContent()"
             (contentChange)="onEditorContent($event)"
           ></app-editor-pane>
         </div>
-      } @else {
-        <div class="preview-pane-wrapper">
+        <div class="pane preview-slot" [style.display]="isEditorOnly() ? 'none' : null">
           <app-preview-pane
             [content]="editContent()"
           ></app-preview-pane>
         </div>
-      }
+      </div>
     </div>
   } @else {
     <div class="editor-page__empty">

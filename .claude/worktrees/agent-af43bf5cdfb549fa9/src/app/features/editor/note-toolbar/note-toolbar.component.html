@@ -1,0 +1,23 @@
+<div class="note-toolbar">
+  <input
+    type="text"
+    class="note-toolbar__title"
+    placeholder="Untitled"
+    aria-label="Note title"
+    data-testid="note-title-input"
+    [value]="titleValue()"
+    (input)="onTitleInput($event)"
+    spellcheck="false"
+    autocomplete="off"
+  />
+  <button
+    mat-icon-button
+    type="button"
+    class="note-toolbar__delete"
+    aria-label="Delete note"
+    data-testid="note-delete-button"
+    (click)="onDeleteClick()"
+  >
+    <mat-icon>delete_outline</mat-icon>
+  </button>
+</div>
