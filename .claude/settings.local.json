@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Skill(gsd-discuss-phase)",
+      "Bash(pwd cat *)",
+      "Bash(ls src/app/layout/sidebar/)",
+      "Bash(ls \"C:/Users/andrs/Desktop/CFPartners/test_gsd/.claude/worktrees/agent-a92066cbb2eab11cc/src/app/layout/sidebar/\")",
+      "Bash(git worktree *)",
+      "Bash(git branch *)",
+      "Bash(timeout 300 npm test)",
+      "Bash(gsd-sdk query *)",
+      "Bash(git add *)",
+      "Bash(git commit *)",
+      "Skill(gsd-code-review)",
+      "Skill(gsd-quick)",
+      "Bash(npm install *)"
+    ]
+  }
+}

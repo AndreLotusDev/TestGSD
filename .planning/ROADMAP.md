@@ -12,7 +12,7 @@ MarkNotes is built in four phases that follow strict dependency order. The data 
 
 Decimal phases appear between their surrounding integers in numeric order.
 
-- [ ] **Phase 1: App Shell & Note Management** - Data models, localStorage persistence, sidebar navigation, and full note CRUD
+- [x] **Phase 1: App Shell & Note Management** - Data models, localStorage persistence, sidebar navigation, and full note CRUD
 - [ ] **Phase 2: Editor & Preview** - Split-pane markdown editor with live preview, view modes, and keyboard shortcuts
 - [ ] **Phase 3: Organization & Search** - Folder tree, tag system, combined filtering, and full-text search
 - [ ] **Phase 4: UX Polish** - Theme toggle, status bar, and scroll synchronization
@@ -34,8 +34,8 @@ Plans:
 - [x] 01-01-PLAN.md — Angular 21 scaffold + Material v21 + core data interfaces (NOTES-06)
 - [x] 01-02-PLAN.md — StorageService + NotesService signal store with debounced persistence (NOTES-01..06)
 - [x] 01-03-PLAN.md — App shell CSS grid layout + Router with hash location + EditorPageComponent route sync (NOTES-06)
-- [ ] 01-04-PLAN.md — SidebarComponent + NoteListComponent (sorted list with snippet, New Note button) (NOTES-01, NOTES-05)
-- [ ] 01-05-PLAN.md — NoteToolbarComponent (rename) + DeleteNoteDialog (confirmed delete) (NOTES-02, NOTES-03, NOTES-04)
+- [x] 01-04-PLAN.md — SidebarComponent + NoteListComponent (sorted list with snippet, New Note button) (NOTES-01, NOTES-05)
+- [x] 01-05-PLAN.md — NoteToolbarComponent (rename) + DeleteNoteDialog (confirmed delete) (NOTES-02, NOTES-03, NOTES-04)
 **UI hint**: yes
 
 ### Phase 2: Editor & Preview
@@ -88,7 +88,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. App Shell & Note Management | 3/5 | Executing | - |
-| 2. Editor & Preview | 0/5 | Planned | - |
-| 3. Organization & Search | 0/? | Not started | - |
-| 4. UX Polish | 0/? | Not started | - |
+| 1. App Shell & Note Management | 5/5 | ✅ Verified | 2026-04-27 |
+| 2. Editor & Preview | 0/5 | Next | - |
+| 3. Organization & Search | 0/? | Planned | - |
+| 4. UX Polish | 0/? | Planned | - |

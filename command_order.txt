@@ -1,0 +1,23 @@
+# 1. Start the project / milestone
+/gsd-new-project
+
+# 2. Discuss the phase before planning
+/gsd-discuss-phase 1
+
+# optional but recommended
+/clear
+
+# 3. Plan the phase
+/gsd-plan-phase 1
+
+# optional but recommended
+/clear
+
+# 4. Execute the phase
+/gsd-execute-phase 1
+
+# 5. Verify what was built
+/gsd-verify-work
+
+# 6. Check progress/status
+/gsd-progress
