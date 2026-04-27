@@ -1,0 +1,28 @@
+:host { display: block; }
+
+.note-toolbar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  &__title {
+    flex: 1;
+    border: none;
+    background: transparent;
+    font-size: 18px;
+    font-weight: 500;
+    padding: 6px 8px;
+    color: inherit;
+    border-radius: 4px;
+    outline: none;
+    transition: background-color 0.12s ease;
+
+    &:hover { background: var(--mat-sys-surface-container, rgba(0, 0, 0, 0.04)); }
+    &:focus { background: var(--mat-sys-surface-container, rgba(0, 0, 0, 0.04)); }
+  }
+
+  &__delete {
+    color: var(--mat-sys-on-surface-variant, #666);
+    &:hover { color: var(--mat-sys-error, #b00020); }
+  }
+}
