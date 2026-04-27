@@ -1,0 +1,16 @@
+<section class="editor-page" data-testid="editor-page">
+  @if (activeNote(); as note) {
+    <header class="editor-page__toolbar" data-testid="toolbar-slot">
+      <!-- NoteToolbarComponent goes here in Plan 05 -->
+      <h2 class="editor-page__title-placeholder">{{ note.title || 'Untitled' }}</h2>
+    </header>
+    <div class="editor-page__body" data-testid="editor-body-slot">
+      <!-- Phase 2 inserts the CodeMirror editor + ngx-markdown preview here -->
+      <p class="editor-page__placeholder">Editor coming in Phase 2.</p>
+    </div>
+  } @else {
+    <div class="editor-page__empty">
+      <p>No note selected.</p>
+    </div>
+  }
+</section>
