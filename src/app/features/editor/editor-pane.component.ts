@@ -39,6 +39,11 @@ export class EditorPaneComponent implements OnInit, OnDestroy {
     effect(() => {
       const newContent = this.content();
       if (this.editorView && !this.ignoreNextUpdate) {
+        const currentContent = this.editorView.state.doc.toString();
+        if (currentContent === newContent) {
+          this.ignoreNextUpdate = false;
+          return;  // content unchanged — do not dispatch; cursor stays in place
+        }
         this.editorView.dispatch({
           changes: {
             from: 0,
