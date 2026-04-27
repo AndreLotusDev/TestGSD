@@ -3,15 +3,15 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: executing
-stopped_at: Completed 01-01-PLAN.md — Angular 21 scaffold + Material v21 + data model
-last_updated: "2026-04-27T16:43:02.943Z"
+stopped_at: Completed 01-02-PLAN.md — StorageService and NotesService signal store
+last_updated: "2026-04-27T16:51:03.644Z"
 last_activity: 2026-04-27
 progress:
   total_phases: 4
   completed_phases: 0
   total_plans: 5
-  completed_plans: 1
-  percent: 20
+  completed_plans: 2
+  percent: 40
 ---
 
 # Project State
@@ -26,11 +26,11 @@ See: .planning/PROJECT.md (updated 2026-04-24)
 ## Current Position
 
 Phase: 01 (app-shell-note-management) — EXECUTING
-Plan: 2 of 5
+Plan: 3 of 5
 Status: Ready to execute
 Last activity: 2026-04-27
 
-Progress: [██░░░░░░░░] 20%
+Progress: [████░░░░░░] 40%
 
 ## Performance Metrics
 
@@ -53,6 +53,7 @@ Progress: [██░░░░░░░░] 20%
 
 *Updated after each plan completion*
 | Phase 01-app-shell-note-management P01 | 6 minutes | 3 tasks | 29 files |
+| Phase 01 P02 | 5 minutes | 2 tasks | 4 files |
 
 ## Accumulated Context
 
@@ -68,6 +69,9 @@ Recent decisions affecting current work:
 - Angular CLI 21.2.8 generates app.ts/app.html/app.scss without .component. suffix — adopted as Angular 21 convention
 - @angular/animations not included in CLI 21 scaffold — installed manually as ^21.2.10
 - sourceMap: false explicitly set in production angular.json to mitigate T-01-02 (source map disclosure)
+- Angular 21 test runner uses Vitest (not Karma/Jasmine) — test specs use vi.spyOn/vi.useFakeTimers instead of jasmine APIs
+- NotesService.updateNote debounces ONLY content-only patches at 400ms; title/folder/tag changes are immediate
+- Single effect() in NotesService persists full AppState to StorageService on every signal change — prevents double-write per tick
 
 ### Pending Todos
 
@@ -89,6 +93,6 @@ Items acknowledged and carried forward from previous milestone close:
 
 ## Session Continuity
 
-Last session: 2026-04-27T16:43:02.928Z
-Stopped at: Completed 01-01-PLAN.md — Angular 21 scaffold + Material v21 + data model
+Last session: 2026-04-27T16:51:03.631Z
+Stopped at: Completed 01-02-PLAN.md — StorageService and NotesService signal store
 Resume file: None

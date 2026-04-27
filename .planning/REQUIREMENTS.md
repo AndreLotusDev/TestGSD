@@ -18,11 +18,16 @@
 
 ### Note Management (NOTES)
 
-- [ ] **NOTES-01**: Usuário pode criar novas notas em branco
-- [ ] **NOTES-02**: Usuário pode renomear notas pelo título
-- [ ] **NOTES-03**: Usuário pode excluir notas (com confirmação)
-- [ ] **NOTES-04**: Notas são salvas automaticamente no localStorage com debounce de 1.5s; flush obrigatório ao navegar para outra nota
-- [ ] **NOTES-05**: Lista de notas na sidebar ordenada por última modificação, exibindo título e snippet de conteúdo
+- [x] **NOTES-01
+**: Usuário pode criar novas notas em branco
+- [x] **NOTES-02
+**: Usuário pode renomear notas pelo título
+- [x] **NOTES-03
+**: Usuário pode excluir notas (com confirmação)
+- [x] **NOTES-04
+**: Notas são salvas automaticamente no localStorage com debounce de 1.5s; flush obrigatório ao navegar para outra nota
+- [x] **NOTES-05
+**: Lista de notas na sidebar ordenada por última modificação, exibindo título e snippet de conteúdo
 - [x] **NOTES-06
 **: Notas e toda a organização persistem entre reloads e fechamento do browser (localStorage)
 
