@@ -4,7 +4,8 @@ import {
   OnDestroy,
   effect,
   inject,
-  signal
+  signal,
+  type WritableSignal
 } from '@angular/core';
 import { ActivatedRoute, Router } from '@angular/router';
 import { toSignal } from '@angular/core/rxjs-interop';
@@ -13,11 +14,14 @@ import { NoteToolbarComponent } from './note-toolbar/note-toolbar.component';
 import { EditorPaneComponent } from './editor-pane.component';
 import { PreviewPaneComponent } from './preview-pane.component';
 import { SplitModule } from 'angular-split';
+import { CommonModule } from '@angular/common';
+
+export type ViewMode = 'editor-only' | 'preview-only' | 'split';
 
 @Component({
   selector: 'app-editor-page',
   standalone: true,
-  imports: [NoteToolbarComponent, EditorPaneComponent, PreviewPaneComponent, SplitModule],
+  imports: [CommonModule, NoteToolbarComponent, EditorPaneComponent, PreviewPaneComponent, SplitModule],
   templateUrl: './editor-page.component.html',
   styleUrl: './editor-page.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush
@@ -31,6 +35,7 @@ export class EditorPageComponent implements OnDestroy {
 
   readonly activeNote = this.notes.activeNote;
   protected editContent = signal<string>('');
+  readonly viewMode = signal<ViewMode>('split');
 
   constructor() {
     effect(() => {
@@ -67,6 +72,22 @@ export class EditorPageComponent implements OnDestroy {
     if (note) {
       this.notes.updateNote(note.id, { content: newContent });
     }
+  }
+
+  setViewMode(mode: ViewMode): void {
+    this.viewMode.set(mode);
+  }
+
+  protected isEditorOnly(): boolean {
+    return this.viewMode() === 'editor-only';
+  }
+
+  protected isPreviewOnly(): boolean {
+    return this.viewMode() === 'preview-only';
+  }
+
+  protected isSplitView(): boolean {
+    return this.viewMode() === 'split';
   }
 
   ngOnDestroy(): void {
