@@ -48,7 +48,13 @@ Plans:
   3. User can drag the divider between editor and preview to resize the panes
   4. User can switch between editor-only, preview-only, and split view modes
   5. Keyboard shortcuts Ctrl+B, Ctrl+I, Ctrl+K, and Tab (list indent) all work inside the editor
-**Plans**: TBD
+**Plans**: 5 plans
+Plans:
+- [ ] 02-01-PLAN.md — CodeMirror 6 integration + EditorPaneComponent with syntax highlighting (EDITOR-01)
+- [ ] 02-02-PLAN.md — ngx-markdown setup + PreviewPaneComponent with 250ms debounce + Prism syntax highlighting (EDITOR-03, EDITOR-04)
+- [ ] 02-03-PLAN.md — Split-pane layout using angular-split + draggable divider (EDITOR-02)
+- [ ] 02-04-PLAN.md — View mode switcher + UI controls (editor-only, preview-only, split) (EDITOR-05)
+- [ ] 02-05-PLAN.md — Keyboard shortcuts: Ctrl+B, Ctrl+I, Ctrl+K, Tab (EDITOR-06)
 **UI hint**: yes
 
 ### Phase 3: Organization & Search
@@ -83,6 +89,6 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. App Shell & Note Management | 3/5 | Executing | - |
-| 2. Editor & Preview | 0/? | Not started | - |
+| 2. Editor & Preview | 0/5 | Planned | - |
 | 3. Organization & Search | 0/? | Not started | - |
 | 4. UX Polish | 0/? | Not started | - |
