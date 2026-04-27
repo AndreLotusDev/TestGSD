@@ -28,7 +28,7 @@ See: .planning/PROJECT.md (updated 2026-04-24)
 Phase: 01 (app-shell-note-management) — EXECUTING (all plans complete, pending verification)
 Plan: 5 of 5
 Status: All plans executed — awaiting verification
-Last activity: 2026-04-27
+Last activity: 2026-04-27 - Completed quick task 260427-q2e: Fix NG0908 error: zone.js is missing
 
 Progress: [██████████] 100%
 
@@ -87,6 +87,12 @@ None yet.
 
 - Verify `@fsegurai/ngx-codemirror` peer dep compatibility with Angular 21 before Phase 2. Fallback: `@ks89/ngx-codemirror6` v3.0.0 or direct CM6 wiring.
 - Verify `angular-split` v20 peer dep with Angular 21 before Phase 1. Fallback: Angular CDK drag-drop.
+
+### Quick Tasks Completed
+
+| # | Description | Date | Commit | Directory |
+|---|-------------|------|--------|-----------|
+| 260427-q2e | Fix NG0908 error: zone.js is missing | 2026-04-27 | ad83f12 | [260427-q2e-fix-ng0908-error-zone-js-is-missing](./quick/260427-q2e-fix-ng0908-error-zone-js-is-missing/) |
 
 ## Deferred Items
 
