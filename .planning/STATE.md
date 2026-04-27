@@ -93,6 +93,7 @@ None yet.
 | # | Description | Date | Commit | Directory |
 |---|-------------|------|--------|-----------|
 | 260427-q2e | Fix NG0908 error: zone.js is missing | 2026-04-27 | ad83f12 | [260427-q2e-fix-ng0908-error-zone-js-is-missing](./quick/260427-q2e-fix-ng0908-error-zone-js-is-missing/) |
+| 260427-rv3 | Fix split editor blinking: change editor pane content binding from note.content to editContent() in both split and editor-only template blocks, and add content equality check in EditorPaneComponent's first effect before dispatching to CodeMirror (to avoid cursor reset when content is unchanged). Keep ignoreNextUpdate flag for correctness. | 2026-04-27 | e0e75d5 | [260427-rv3-fix-split-editor-blinking-change-editor-](./quick/260427-rv3-fix-split-editor-blinking-change-editor-/) |
 
 ## Deferred Items
 
