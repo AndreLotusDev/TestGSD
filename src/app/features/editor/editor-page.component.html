@@ -43,7 +43,7 @@
           <!-- Editor Pane (left) -->
           <as-split-area [size]="50">
             <app-editor-pane
-              [content]="note.content || ''"
+              [content]="editContent()"
               (contentChange)="onEditorContent($event)"
             ></app-editor-pane>
           </as-split-area>
@@ -61,7 +61,7 @@
       } @else if (isEditorOnly()) {
         <div class="editor-pane-wrapper">
           <app-editor-pane
-            [content]="note.content || ''"
+            [content]="editContent()"
             (contentChange)="onEditorContent($event)"
           ></app-editor-pane>
         </div>
