@@ -1,3 +1,19 @@
+---
+gsd_state_version: 1.0
+milestone: v1.0
+milestone_name: milestone
+status: executing
+stopped_at: Completed 01-01-PLAN.md — Angular 21 scaffold + Material v21 + data model
+last_updated: "2026-04-27T16:43:02.943Z"
+last_activity: 2026-04-27
+progress:
+  total_phases: 4
+  completed_phases: 0
+  total_plans: 5
+  completed_plans: 1
+  percent: 20
+---
+
 # Project State
 
 ## Project Reference
@@ -5,20 +21,21 @@
 See: .planning/PROJECT.md (updated 2026-04-24)
 
 **Core value:** Split-pane editor + live preview — write markdown on the left, see formatted output on the right, instantly
-**Current focus:** Phase 1 — App Shell & Note Management
+**Current focus:** Phase 01 — app-shell-note-management
 
 ## Current Position
 
-Phase: 1 of 4 (App Shell & Note Management)
-Plan: 0 of ? in current phase
-Status: Ready to plan
-Last activity: 2026-04-27 — Roadmap created, phases derived from requirements
+Phase: 01 (app-shell-note-management) — EXECUTING
+Plan: 2 of 5
+Status: Ready to execute
+Last activity: 2026-04-27
 
-Progress: [░░░░░░░░░░] 0%
+Progress: [██░░░░░░░░] 20%
 
 ## Performance Metrics
 
 **Velocity:**
+
 - Total plans completed: 0
 - Average duration: —
 - Total execution time: 0 hours
@@ -30,10 +47,12 @@ Progress: [░░░░░░░░░░] 0%
 | - | - | - | - |
 
 **Recent Trend:**
+
 - Last 5 plans: —
 - Trend: —
 
 *Updated after each plan completion*
+| Phase 01-app-shell-note-management P01 | 6 minutes | 3 tasks | 29 files |
 
 ## Accumulated Context
 
@@ -46,6 +65,9 @@ Recent decisions affecting current work:
 - localStorage-only persistence (personal use, no backend)
 - Split-pane as core UI layout (product core value)
 - No import/export in v1 (scope simplification)
+- Angular CLI 21.2.8 generates app.ts/app.html/app.scss without .component. suffix — adopted as Angular 21 convention
+- @angular/animations not included in CLI 21 scaffold — installed manually as ^21.2.10
+- sourceMap: false explicitly set in production angular.json to mitigate T-01-02 (source map disclosure)
 
 ### Pending Todos
 
@@ -67,6 +89,6 @@ Items acknowledged and carried forward from previous milestone close:
 
 ## Session Continuity
 
-Last session: 2026-04-27
-Stopped at: Roadmap created — ready to run /gsd-plan-phase 1
+Last session: 2026-04-27T16:43:02.928Z
+Stopped at: Completed 01-01-PLAN.md — Angular 21 scaffold + Material v21 + data model
 Resume file: None

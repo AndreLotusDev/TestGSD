@@ -29,7 +29,13 @@ Decimal phases appear between their surrounding integers in numeric order.
   3. User can delete a note after confirming, and it is removed from the list
   4. Notes persist across browser refresh and browser close/reopen without any user action
   5. Sidebar note list is sorted by last modification time and shows a content snippet
-**Plans**: TBD
+**Plans**: 5 plans
+Plans:
+- [ ] 01-01-PLAN.md — Angular 21 scaffold + Material v21 + core data interfaces (NOTES-06)
+- [ ] 01-02-PLAN.md — StorageService + NotesService signal store with debounced persistence (NOTES-01..06)
+- [ ] 01-03-PLAN.md — App shell CSS grid layout + Router with hash location + EditorPageComponent route sync (NOTES-06)
+- [ ] 01-04-PLAN.md — SidebarComponent + NoteListComponent (sorted list with snippet, New Note button) (NOTES-01, NOTES-05)
+- [ ] 01-05-PLAN.md — NoteToolbarComponent (rename) + DeleteNoteDialog (confirmed delete) (NOTES-02, NOTES-03, NOTES-04)
 **UI hint**: yes
 
 ### Phase 2: Editor & Preview
@@ -76,7 +82,7 @@ Phases execute in numeric order: 1 → 2 → 3 → 4
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. App Shell & Note Management | 0/? | Not started | - |
+| 1. App Shell & Note Management | 0/5 | Not started | - |
 | 2. Editor & Preview | 0/? | Not started | - |
 | 3. Organization & Search | 0/? | Not started | - |
 | 4. UX Polish | 0/? | Not started | - |

@@ -23,7 +23,8 @@
 - [ ] **NOTES-03**: Usuário pode excluir notas (com confirmação)
 - [ ] **NOTES-04**: Notas são salvas automaticamente no localStorage com debounce de 1.5s; flush obrigatório ao navegar para outra nota
 - [ ] **NOTES-05**: Lista de notas na sidebar ordenada por última modificação, exibindo título e snippet de conteúdo
-- [ ] **NOTES-06**: Notas e toda a organização persistem entre reloads e fechamento do browser (localStorage)
+- [x] **NOTES-06
+**: Notas e toda a organização persistem entre reloads e fechamento do browser (localStorage)
 
 ### Organization (ORG)
 
