@@ -12,7 +12,7 @@ import {
   ChangeDetectionStrategy,
   inject
 } from '@angular/core';
-import { EditorView, BasicSetup } from 'codemirror';
+import { EditorView, basicSetup } from 'codemirror';
 import { markdown } from '@codemirror/lang-markdown';
 import { KeyboardShortcutsService } from './keyboard-shortcuts.service';
 
@@ -68,7 +68,7 @@ export class EditorPaneComponent implements OnInit, OnDestroy {
       this.editorView = new EditorView({
         doc: this.content(),
         extensions: [
-          BasicSetup,
+          basicSetup,
           markdown(),
           EditorView.updateListener.of((update) => {
             if (update.docChanged) {

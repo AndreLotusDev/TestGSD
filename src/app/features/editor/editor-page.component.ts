@@ -13,7 +13,7 @@ import { NotesService } from '../../core/services/notes.service';
 import { NoteToolbarComponent } from './note-toolbar/note-toolbar.component';
 import { EditorPaneComponent } from './editor-pane.component';
 import { PreviewPaneComponent } from './preview-pane.component';
-import { SplitModule } from 'angular-split';
+import { AngularSplitModule } from 'angular-split';
 import { CommonModule } from '@angular/common';
 
 export type ViewMode = 'editor-only' | 'preview-only' | 'split';
@@ -21,7 +21,7 @@ export type ViewMode = 'editor-only' | 'preview-only' | 'split';
 @Component({
   selector: 'app-editor-page',
   standalone: true,
-  imports: [CommonModule, NoteToolbarComponent, EditorPaneComponent, PreviewPaneComponent, SplitModule],
+  imports: [CommonModule, NoteToolbarComponent, EditorPaneComponent, PreviewPaneComponent, AngularSplitModule],
   templateUrl: './editor-page.component.html',
   styleUrl: './editor-page.component.scss',
   changeDetection: ChangeDetectionStrategy.OnPush
