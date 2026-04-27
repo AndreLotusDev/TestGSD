@@ -79,24 +79,24 @@ _Preenchido pelo roadmapper — mapeamento de requisitos → fases_
 
 | REQ-ID | Phase | Status |
 |--------|-------|--------|
-| EDITOR-01 | — | — |
-| EDITOR-02 | — | — |
-| EDITOR-03 | — | — |
-| EDITOR-04 | — | — |
-| EDITOR-05 | — | — |
-| EDITOR-06 | — | — |
-| NOTES-01 | — | — |
-| NOTES-02 | — | — |
-| NOTES-03 | — | — |
-| NOTES-04 | — | — |
-| NOTES-05 | — | — |
-| NOTES-06 | — | — |
-| ORG-01 | — | — |
-| ORG-02 | — | — |
-| ORG-03 | — | — |
-| ORG-04 | — | — |
-| SEARCH-01 | — | — |
-| SEARCH-02 | — | — |
-| UX-01 | — | — |
-| UX-02 | — | — |
-| UX-03 | — | — |
+| NOTES-01 | Phase 1 | Pending |
+| NOTES-02 | Phase 1 | Pending |
+| NOTES-03 | Phase 1 | Pending |
+| NOTES-04 | Phase 1 | Pending |
+| NOTES-05 | Phase 1 | Pending |
+| NOTES-06 | Phase 1 | Pending |
+| EDITOR-01 | Phase 2 | Pending |
+| EDITOR-02 | Phase 2 | Pending |
+| EDITOR-03 | Phase 2 | Pending |
+| EDITOR-04 | Phase 2 | Pending |
+| EDITOR-05 | Phase 2 | Pending |
+| EDITOR-06 | Phase 2 | Pending |
+| ORG-01 | Phase 3 | Pending |
+| ORG-02 | Phase 3 | Pending |
+| ORG-03 | Phase 3 | Pending |
+| ORG-04 | Phase 3 | Pending |
+| SEARCH-01 | Phase 3 | Pending |
+| SEARCH-02 | Phase 3 | Pending |
+| UX-01 | Phase 4 | Pending |
+| UX-02 | Phase 4 | Pending |
+| UX-03 | Phase 4 | Pending |
