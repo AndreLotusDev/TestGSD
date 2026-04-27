@@ -1,0 +1,16 @@
+<div class="sidebar">
+  <header class="sidebar__header">
+    <span class="sidebar__brand">MarkNotes</span>
+    <button
+      mat-flat-button
+      color="primary"
+      class="sidebar__new"
+      data-testid="new-note-button"
+      (click)="onCreateNote()"
+    >
+      <mat-icon aria-hidden="true">add</mat-icon>
+      New Note
+    </button>
+  </header>
+  <app-note-list class="sidebar__list" />
+</div>

@@ -1,0 +1,22 @@
+@if (rows().length === 0) {
+  <p class="note-list__empty" data-testid="note-list-empty">No notes yet.</p>
+} @else {
+  <ul class="note-list" data-testid="note-list">
+    @for (row of rows(); track trackById($index, row)) {
+      <li
+        class="note-list__item"
+        [class.note-list__item--active]="row.id === activeId()"
+        data-testid="note-list-item"
+      >
+        <a
+          [routerLink]="['/note', row.id]"
+          class="note-list__link"
+          [attr.data-note-id]="row.id"
+        >
+          <span class="note-list__title">{{ row.title }}</span>
+          <span class="note-list__snippet">{{ row.snippet }}</span>
+        </a>
+      </li>
+    }
+  </ul>
+}
